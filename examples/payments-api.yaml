@@ -1,0 +1,11 @@
+openapi: 3.0.0
+servers: [{ url: 'http://api.example.com' }]
+paths:
+  /payments:
+    post:
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: true
