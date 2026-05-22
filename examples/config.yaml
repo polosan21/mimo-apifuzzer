@@ -1,0 +1,16 @@
+# mimo-apifuzzer Configuration
+api:
+  key: "${MIMO_API_KEY}"
+  base_url: "https://token-plan-sgp.xiaomimimo.com/v1"
+  model: "mimo-v2.5-pro"
+
+audit:
+  min_severity: "informational"
+  pattern_analysis: true
+  deep_reasoning: true
+  cross_validation: true
+  timeout: 120
+
+output:
+  json_report: "audit-report.json"
+  markdown_report: "audit-report.md"
